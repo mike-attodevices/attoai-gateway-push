@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# Atto local-only artifacts. Project content under `.atto/`
+# (`.atto/pm/`, `.atto/docs/`, `.atto/policy.yaml`,
+# `.atto/comments/`, `.atto/queries/`, `.atto/subscriptions/`,
+# `.atto/redirects/`, `.atto/external_assets.yaml`,
+# `.atto/AGENTS.md`) is intentionally NOT listed here so it
+# remains commit-visible.
+.atto/wheels/
+.atto/cache/
+.atto/tmp/
+.atto/config.yaml
+.atto/import-report.json
+.atto/import-report.md
+.attokit/
+
+# EDA build artifacts
+obj_dir/
+build/
+sim_build/
+synthesis/*/reports/
+synthesis/*/logs/
+*.vcd
+*.log
+*.o
+*.a
+
+# IDE
+.vscode/
+.idea/

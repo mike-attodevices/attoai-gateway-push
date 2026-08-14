@@ -1,0 +1,11 @@
+[project]
+name = "gw-push"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["attokit"]
+
+[tool.attokit]
+entry_module = "top"
+
+[tool.uv]
+find-links = [".atto/wheels"]
